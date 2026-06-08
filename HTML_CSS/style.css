@@ -1,0 +1,121 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height:100%;
+  width: 100%;
+}
+
+main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: rgb(0, 111, 222); */
+  height: 100vh;
+  color: white;
+  background-image: url(peter-rovder-X_5kMOSxLzw-unsplash.jpg);
+  background-size: cover;
+  background-position: center;
+  object-fit: cover;
+}
+form{
+  background-color: rgb(12, 52, 69);
+  height: 70vh;
+  width: 50vw;
+  border-radius: 40px;
+  padding: 2rem 2rem;
+  margin-right: 2em;
+  color: rgb(255, 255, 255);
+  background-color: rgba(255, 255, 255, 0.15);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+h1{
+  font-size: 2.7em;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+   color:rgb(255, 255, 255);
+   padding: 1em;
+   text-align: center;
+   line-height: 1.2;
+}
+.labelbox{
+  width:100%;
+  outline: none;
+  border-radius: 2em;
+  border: none;
+  padding: 1rem 1.25rem;
+  display: block;
+  margin-bottom: 0.5em;
+  
+}
+.head{
+  font-size:1.25em;
+  color: rgb(255, 255, 255);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#checkbox{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 1.03em;
+}
+#checkbox a{
+  margin-left: auto;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  outline: none;
+}
+#clickbutton{
+ padding:1rem 1.25rem;
+ width:100%;
+ display: block;
+ margin: 1rem auto 0;
+ border-radius: 2vw;
+ border: none;
+ outline: none;
+ background-color: rgb(149, 149, 255);
+ color: rgb(0, 0, 0);
+ font-size: 1.02em;
+ font-weight: 800;
+ text-transform: uppercase;
+ cursor: pointer;
+
+ transition:all 0.3s ease;
+}
+p{
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding-left: 0;
+  margin-top: 1.2rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#button{
+  display: flex;
+  justify-content: center;
+  padding-left: 0;
+  gap:2.2em;
+  margin-top: 1rem;
+}
+#button button{
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  cursor: pointer;
+  outline: none;
+  border: none;
+
+    transition:all 0.3s ease;
+}
+#button button:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+  
+}
+ #clickbutton:hover{
+  transform: scale(1.03);
+  box-shadow: 0 0 15px rgba(149,149,255,0.6);
+}
